@@ -1,5 +1,5 @@
 BATRIDER: CHASE! -- N64 / PS VITA PACKAGE MAKER
-===============================================                    (commit d20fac4, 2026-10-22)
+===============================================                    (commit 0bf4d1b, 2026-11-01)
 
 Batrider: Chase! is an arrangement of Raizing's Armed Police Batrider by Coin-Op Game Studio. This
 kit makes it for the Nintendo 64 (batrider_n64_chase.z64) and the PS Vita (batrider_vita.vpk) from

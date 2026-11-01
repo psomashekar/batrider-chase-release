@@ -2,15 +2,15 @@
   "kit": 1,
   "set": "batriderj",
   "check": "0ba7ebc0746ac3b7bb0b9ce7682a3ffa25fb0e31df5dde263ddfb323c1d8bc98",
-  "built": "2026-10-22 07:06",
-  "source": "d20fac4",
+  "built": "2026-11-01 13:18",
+  "source": "0bf4d1b",
   "entries": [
     {
       "platform": "n64",
       "out": "n64/batrider_n64_chase.z64",
       "blob": "n64.bin",
-      "size": 49430528,
-      "sha256": "77726cd9e1608f7b8e9246e5887144463be4430ca2ea97ddeecda6c4c72f4e8c"
+      "size": 49446912,
+      "sha256": "6b46b2fb513b11b586a6a70b803ace169507e98f8c662b9a57b554f8bd8958cd"
     },
     {
       "platform": "n64",
